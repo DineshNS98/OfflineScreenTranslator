@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Screen Translator</string>
+    <string name="notification_channel_name">Screen Translation</string>
+    <string name="notification_title">Screen Translator Active</string>
+    <string name="notification_text">Tap the floating button to translate one frame.</string>
+
+    <string name="title_offline_translator">Offline Screen Translator</string>
+    <string name="subtitle_offline_translator">Tap the floating button whenever you need one-shot OCR plus translation.</string>
+
+    <string name="language_card_title">Translation Languages</string>
+    <string name="language_card_subtitle">Search and pick source/target languages from ML Kit supported languages.</string>
+    <string name="source_language_label">Source language</string>
+    <string name="target_language_label">Target language</string>
+    <string name="swap_languages">Swap languages</string>
+    <string name="unknown_language">Unknown language</string>
+    <string name="last_used_pair_template">Last used pair: %1$s -> %2$s</string>
+
+    <string name="overlay_permission_title">Overlay Permission</string>
+    <string name="overlay_permission_body">Needed to show the floating translate button and translated text above other apps.</string>
+    <string name="capture_permission_title">Screen Capture Permission</string>
+    <string name="capture_permission_body">Needed to capture one frame only when you tap the floating button. No continuous capture.</string>
+
+    <string name="status_granted">Granted</string>
+    <string name="status_not_granted">Not granted</string>
+
+    <string name="grant_overlay_permission">Grant Overlay Permission</string>
+    <string name="grant_capture_permission">Grant Screen Capture Permission</string>
+    <string name="start_translation_service">Start Translation Service</string>
+    <string name="stop_service">Stop Service</string>
+</resources>

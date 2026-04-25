@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="surfaceBackground">#FF101216</color>
+    <color name="cardBackground">#FF181B20</color>
+    <color name="cardStroke">#FF2C323B</color>
+    <color name="onSurface">#FFF2F4F8</color>
+    <color name="onSurfaceVariant">#FFBBC2CF</color>
+    <color name="floatingButton">#FF4C6FFF</color>
+</resources>
